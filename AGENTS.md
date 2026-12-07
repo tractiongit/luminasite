@@ -11,5 +11,5 @@
 - Scripts antigos de download/localização e clone_backup são históricos; não executá-los para atualizar conteúdo.
 - Preview: `python -m http.server 8080 --bind 127.0.0.1` nesta pasta.
 - Validar imagens, caminhos locais e apresentação responsiva após mudanças visuais.
-- Publicação ainda não identificada. Não afirmar que a versão local está no ar sem verificar.
+- Publicação confirmada por prints do Cloudflare em 2026-09-18: Pages `luminasite`, repositório `tractiongit/luminasite`, branch de produção `main`, deploys automáticos habilitados. Push na branch de produção dispara deploy; confirmar sucesso e conteúdo no domínio antes de afirmar que está no ar.
 - Nunca registrar tokens, senhas ou remotes com credenciais.

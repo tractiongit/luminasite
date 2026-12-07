@@ -25,7 +25,9 @@ Abra http://127.0.0.1:8080/ e confira a seção alterada em desktop e celular.
 
 ## Publicação
 
-Provedor e fluxo ainda não confirmados. Edição local não equivale à publicação. Registrar o procedimento quando identificado.
+Confirmado por prints do Cloudflare em 2026-09-18: projeto Cloudflare Pages `luminasite`, conectado a `tractiongit/luminasite`, com branch de produção `main` e deploys automáticos habilitados. O domínio `luminaodonto.com.br` aponta para `luminasite.pages.dev`.
+
+Push na branch `main` dispara a publicação automática. Edição local não publica; após push, conferir o sucesso do deploy e validar o conteúdo em https://luminaodonto.com.br/.
 
 ## Outra versão
 
