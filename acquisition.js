@@ -15,8 +15,7 @@
     whatsappLink: 'https://go.pipelead.to/w/FHiQn3',
     label: 'Google Ads',
   };
-  const origins = [
-    googleAds,
+  const linkPageOrigins = [
     {
       id: 'instagram_lara',
       route: 'ig',
@@ -51,7 +50,8 @@
       label: 'Perfil da Empresa Google',
     },
   ];
-  const entryOrigins = new Map(origins.map((origin) => ['/links/' + origin.route, origin]));
+  const origins = [googleAds, ...linkPageOrigins];
+  const entryOrigins = new Map(linkPageOrigins.map((origin) => ['/links/' + origin.route, origin]));
   const websitePages = new Map([
     ['/', 'home'],
     ['/links', 'links'],
